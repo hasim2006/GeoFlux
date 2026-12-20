@@ -8,7 +8,7 @@
 [![Three.js Engine](https://img.shields.io/badge/Three.js-r170-black?style=for-the-badge&logo=three.js)](https://threejs.org)
 [![Web Audio Procedural Synth](https://img.shields.io/badge/Web%20Audio-Procedural%20Soundscape-34A853?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
 [![Playwright 60 FPS](https://img.shields.io/badge/Playwright-Headless%20Capture-45ba4b?style=for-the-badge&logo=playwright)](https://playwright.dev)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg?style=for-the-badge)](https://opensource.org/licenses/Apache-2.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 
 <br/>
 
@@ -29,7 +29,6 @@
 <br/>
 
 ### Watch Full 1080p Master Ad with Procedural Audio
-https://github.com/user-attachments/assets/demo-video
 
 *(Direct repository media link: [`assets/geoflux_demo.mp4`](assets/geoflux_demo.mp4))*
 
